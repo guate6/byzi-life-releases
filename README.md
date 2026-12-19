@@ -15,3 +15,5 @@ This is the official home for Byzi Life Android app downloads. Every release her
 ---
 
 Byzi Life™ is a trademark of Raúl E. Fernández.
+
+The Android app checks this file for updates: https://raw.githubusercontent.com/guate6/byzi-life-releases/main/version.json

@@ -1,0 +1,7 @@
+{
+  "versionCode": 20,
+  "versionName": "0.6.1",
+  "apkUrl": "https://github.com/guate6/byzi-life-releases/releases/download/v0.6.1/Byzi-Life-v0.6.1-release.apk",
+  "releaseNotes": "Adds in-app updates: Byzi Life checks for a newer version when it opens and offers Update now or Later. Settings has Check for updates. Old downloaded update files are cleared automatically.",
+  "publishedAt": "2026-12-19"
+}
