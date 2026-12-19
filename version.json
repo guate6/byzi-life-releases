@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.6.2",
-  "apkUrl": "https://github.com/guate6/byzi-life-releases/releases/download/v0.6.2/Byzi-Life-v0.6.2-release.apk",
-  "releaseNotes": "Fixes blank app icon in Android file managers, adds text-size controls across readings and guides, adds a top-bar message bell icon for welcome/privacy info and update alerts, and unifies the borderless cross launcher icon.",
+  "versionCode": 22,
+  "versionName": "0.6.3",
+  "apkUrl": "https://github.com/guate6/byzi-life-releases/releases/download/v0.6.3/Byzi-Life-v0.6.3-release.apk",
+  "releaseNotes": "Cleans up inline prayer glossary links, fixes the top-bar message bell red dot so it clears when you tap Got it or Later, and matches the top-bar cross icon to the borderless home-screen icon.",
   "publishedAt": "2026-12-19"
 }
