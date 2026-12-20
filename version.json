@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.6.3",
-  "apkUrl": "https://github.com/guate6/byzi-life-releases/releases/download/v0.6.3/Byzi-Life-v0.6.3-release.apk",
-  "releaseNotes": "Cleans up inline prayer glossary links, fixes the top-bar message bell red dot so it clears when you tap Got it or Later, and matches the top-bar cross icon to the borderless home-screen icon.",
-  "publishedAt": "2026-12-19"
+  "versionCode": 23,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/guate6/byzi-life-releases/releases/download/v0.7.0/Byzi-Life-v0.7.0-release.apk",
+  "releaseNotes": "Adds English, Español, and Українська UI plus verified Byzantine Catholic Spanish and Ukrainian prayers (with a per-prayer language pill), Several support on For the Sick, renamed glossary categories, a Settings gear icon, and resized web app icons.",
+  "publishedAt": "2026-12-20"
 }
